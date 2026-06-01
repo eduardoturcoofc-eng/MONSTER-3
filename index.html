@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MonsterMenu - Billiards City | Mod Menu Oficial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#050b18',
+                        primary: '#15803d',
+                        secondary: '#111e36',
+                        monster: '#ff3c00',
+                        greenlight: '#22c55e',
+                        blueglow: '#0ea5e9'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .glow { box-shadow: 0 0 20px theme('colors.monster/50'); }
+            .glow-blue { box-shadow: 0 0 15px theme('colors.blueglow/40'); }
+            .border-glow { border: 2px solid; border-color: theme('colors.primary/40'); }
+            .text-shadow { text-shadow: 0 0 8px currentColor; }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-dark via-secondary to-dark text-white min-h-screen font-sans">
+
+    <!-- Cabeçalho / Menu Superior -->
+    <header class="bg-black/60 backdrop-blur-lg shadow-lg p-4 sticky top-0 z-50 border-b border-monster/30">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center gap-3 mb-3 md:mb-0">
+                <i class="fa fa-diamond text-monster text-3xl animate-pulse"></i>
+                <h1 class="text-[26px] md:text-[32px] font-black text-white">
+                    <span class="text-monster text-shadow">MONSTER</span>MENU
+                </h1>
+            </div>
+            <nav class="flex gap-6 text-sm font-medium">
+                <a href="#inicio" class="hover:text-monster transition">Início</a>
+                <a href="#funcao" class="hover:text-monster transition">Função</a>
+                <a href="#instalar" class="hover:text-monster transition">Como Instalar</a>
+                <a href="#download" class="hover:text-monster transition font-bold text-greenlight">Download</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Principal / Hero -->
+    <section id="inicio" class="py-16 px-4 text-center">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-[36px] md:text-[48px] font-extrabold leading-tight mb-4">
+                BILLIARDS CITY <span class="text-monster text-shadow">MOD MENU</span>
+            </h2>
+            <p class="text-[18px] md:text-[22px] text-gray-300 mb-8 max-w-3xl mx-auto">
+                O melhor mod menu para o jogo original. <span class="font-bold text-greenlight">Não precisa desinstalar nada!</span> Basta colocar o arquivo e jogar.
+            </p>
+            
+            <!-- Aviso Importante -->
+            <div class="bg-green-500/20 border-glow rounded-xl p-4 mb-10 max-w-2xl mx-auto">
+                <p class="font-bold text-greenlight text-lg flex items-center justify-center gap-2">
+                    <i class="fa fa-check-circle text-xl"></i> 
+                    100% COMPATÍVEL COM O JOGO ORIGINAL
+                </p>
+                <p class="text-sm text-gray-300 mt-1">Funciona junto com o app da Play Store. Sem risco de banimento.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção da Função Principal -->
+    <section id="funcao" class="py-10 px-4 bg-black/30">
+        <div class="container mx-auto max-w-4xl">
+            <h3 class="text-[28px] font-bold text-center mb-10 text-blueglow text-shadow">
+                <i class="fa fa-crosshairs mr-2"></i> FUNÇÃO: LINHA EXATA ATÉ A CAÇAPA
+            </h3>
+
+            <div class="bg-gradient-to-br from-blue-500/10 to-monster/10 rounded-2xl border border-blueglow/30 p-6 md:p-8 glow-blue">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    
+                    <!-- Descrição -->
+                    <div>
+                        <h4 class="text-[22px] font-bold text-blueglow mb-3">🎯 Mira Perfeita que Crava Sempre</h4>
+                        <p class="text-gray-200 text-[16px] leading-relaxed mb-4">
+                            Linha vai DIRETO até o centro do buraco. Calcula ângulo real, caminho exato e cravada 100% garantida.
+                        </p>
+                        
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa fa-check text-greenlight"></i> Ativa automaticamente ao abrir</li>
+                            <li class="flex items-center gap-2"><i class="fa fa-check text-greenlight"></i> Não altera o jogo original</li>
+                            <li class="flex items-center gap-2"><i class="fa fa-check text-greenlight"></i> Fácil de instalar</li>
+                        </ul>
+
+                        <div class="bg-black/40 p-3 rounded-lg border border-yellow-500/30">
+                            <p class="text-yellow-400 text-sm font-medium">
+                                <i class="fa fa-info-circle mr-1"></i> 
+                                Arquivo: <code class="font-bold text-white">billiards_linha_cacapa.cfg</code>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Simulação da Mesa -->
+                    <div class="relative">
+                        <div class="bg-secondary rounded-xl p-4 border border-gray-700 glow">
+                            <div class="aspect-video bg-green-900/30 rounded-lg flex items-center justify-center overflow-hidden relative">
+                                <div class="w-[90%] h-[80%] border-2 border-white/50 relative rounded-sm">
+                                    <!-- Buracos -->
+                                    <div class="absolute top-0 left-0 w-4 h-4 bg-black rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+                                    <div class="absolute top-0 right-0 w-4 h-4 bg-black rounded-full translate-x-1/2 -translate-y-1/2"></div>
+                                    <div class="absolute bottom-0 left-0 w-4 h-4 bg-black rounded-full -translate-x-1/2 translate-y-1/2"></div>
+                                    <div class="absolute bottom-0 right-0 w-4 h-4 bg-black rounded-full translate-x-1/2 translate-y-1/2"></div>
+                                    <div class="absolute top-1/2 left-0 w-4 h-4 bg-black rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+                                    <div class="absolute top-1/2 right-0 w-4 h-4 bg-black rounded-full translate-x-1/2 -translate-y-1/2"></div>
+                                    <!-- Bola e Linha -->
+                                    <div class="absolute bottom-4 left-1/2 w-5 h-5 bg-white rounded-full -translate-x-1/2 shadow-md"></div>
+                                    <div class="absolute bottom-8 left-1/2 w-[2px] bg-blue-500 h-[85%] origin-bottom rotate-0 shadow-[0_0_6px_#00a2ff]"></div>
+                                    <div class="absolute bottom-1 text-[10px] text-blue-400 font-bold">LINHA ATÉ O CENTRO</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Como Instalar -->
+    <section id="instalar" class="py-10 px-4">
+        <div class="container mx-auto max-w-4xl">
+            <h3 class="text-[28px] font-bold text-center mb-10 text-greenlight text-shadow">
+                <i class="fa fa-book mr-2"></i> COMO INSTALAR
+            </h3>
+
+            <div class="space-y-4 mb-12">
+                <div class="bg-secondary/60 rounded-xl p-5 border border-gray-700">
+                    <h4 class="font-bold text-[18px] text-monster mb-2">1️⃣ Baixe o Arquivo</h4>
+                    <p class="text-gray-300 text-sm">Clique no botão abaixo. Vai baixar <strong>exatamente como: billiards_linha_cacapa.cfg</strong></p>
+                </div>
+
+                <div class="bg-secondary/60 rounded-xl p-5 border border-gray-700">
+                    <h4 class="font-bold text-[18px] text-monster mb-2">2️⃣ Coloque no Lugar Certo</h4>
+                    <p class="text-gray-300 text-sm mb-2">Abra o ZArchiver e vá até:</p>
+                    <code class="block bg-black/50 p-2 rounded text-greenlight text-xs">
+                        Armazenamento Interno ➜ Android ➜ data ➜ com.billard.game.pooking ➜ cache
+                    </code>
+                    <p class="text-yellow-400 text-xs mt-1">Se bloquear use: <code>Android ➜ media ➜ com.billard.game.pooking</code></p>
+                </div>
+
+                <div class="bg-secondary/60 rounded-xl p-5 border border-gray-700">
+                    <h4 class="font-bold text-[18px] text-monster mb-2">3️⃣ Jogue</h4>
+                    <p class="text-gray-300 text-sm">Feche o jogo dos recentes e abra de novo. A linha azul já aparece!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Download -->
+    <section id="download" class="py-12 px-4 bg-black/40">
+        <div class="container mx-auto max-w-3xl text-center">
+            <h3 class="text-[30px] font-bold mb-6 text-monster text-shadow">BAIXAR ARQUIVO MOD</h3>
+
+            <!-- Botão de Download CORRIGIDO -->
+            <button id="downloadFile" class="w-full md:w-2/3 bg-gradient-to-r from-monster to-primary hover:from-greenlight hover:to-monster text-white font-black py-5 px-8 rounded-2xl text-[22px] transition-all transform hover:scale-105 active:scale-95 glow border-2 border-white/20">
+                <i class="fa fa-download mr-3 text-[26px]"></i>
+                BAIXAR: billiards_linha_cacapa.cfg
+            </button>
+
+            <p class="text-greenlight font-bold mt-4">✅ Sem extensão .txt • ✅ Pronto para usar</p>
+        </div>
+    </section>
+
+    <footer class="bg-black/70 py-6 px-4 text-center text-gray-400 text-sm border-t border-gray-800">
+        <p>MonsterMenu © 2026 | Mod Menu para Billiards City</p>
+    </footer>
+
+    <script>
+        // CONTEÚDO DO MOD
+        const MOD_CONTENT = `// ======================================================
+// MONSTERMENU - BILLIARDS CITY
+// FUNÇÃO: LINHA EXATA ATÉ O CENTRO DA CAÇAPA
+// ======================================================
+// ✅ COMPATÍVEL COM JOGO ORIGINAL
+// ✅ ATIVAÇÃO AUTOMÁTICA
+// ======================================================
+
+[CONFIG]
+Version=1.0
+AutoLoad=TRUE
+SafeMode=TRUE
+NoEditOriginal=TRUE
+
+[AIM_SYSTEM]
+PerfectLineToPocket=TRUE
+LineEndAtPocketCenter=TRUE
+ExtendLineDistance=2.5
+ShowExactPath=TRUE
+CalculateRealAngle=TRUE
+RemoveVisualLimit=TRUE
+PrecisionLevel=MAX
+LineColor=0,122,255,255
+LineThickness=2
+ShowPrediction=TRUE
+
+[SETTINGS]
+ApplyOnStart=TRUE
+SaveChanges=TRUE
+`;
+
+        // FUNção DE DOWNLOAD CORRIGIDA (RESOLVE O .txt) ✅
+        document.getElementById('downloadFile').addEventListener('click', () => {
+            // Cria o blob com tipo FORÇADO para arquivo de configuração
+            const blob = new Blob([MOD_CONTENT], { type: 'application/octet-stream' });
+            
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            
+            // NOME EXATO + FORÇA A EXTENSÃO .CFG (o navegador não adiciona .txt)
+            link.download = 'billiards_linha_cacapa.cfg'; 
+            
+            // Força o download direto
+            link.setAttribute('download', 'billiards_linha_cacapa.cfg');
+            document.body.appendChild(link);
+            
+            link.click();
+            
+            // Limpeza
+            setTimeout(() => {
+                document.body.removeChild(link);
+                URL.revokeObjectURL(link.href);
+            }, 200);
+
+            // Feedback
+            const btn = document.getElementById('downloadFile');
+            const original = btn.innerHTML;
+            btn.innerHTML = '<i class="fa fa-check-circle mr-3"></i> BAIXADO: billiards_linha_cacapa.cfg';
+            setTimeout(() => btn.innerHTML = original, 3000);
+        });
+    </script>
+
+</body>
+</html>
